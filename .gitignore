@@ -1,0 +1,74 @@
+﻿# Python environments
+.venv/
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+
+# Credentials
+.env
+.env.*
+!.env.example
+secrets/
+credentials/
+
+# Research datasets and annotation evidence
+Dialogue_Summarization/analysis/
+Dialogue_Summarization/processed/
+Dialogue_Summarization/silver_summaries/
+Dialogue_Summarization/v3_3_2_validation/
+Dialogue_Summarization/v3_3_3/
+Dialogue_Summarization/submitted/
+Dialogue_Summarization/data/
+RP/
+RP-CODE_AUDIT_*/
+private_data/
+extracted_conversation/
+
+# Experimental output folders
+stage154_*/
+stage155_*/
+stage156_*/
+stage157_*/
+stage158_*/
+stage159_*/
+stage162_*/
+architecture_audit/
+
+# Research data and binary outputs
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.pkl
+*.joblib
+*.npy
+*.npz
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+*.gguf
+*.ckpt
+*.model
+*.zip
+
+# Generated documents and reports
+*.pdf
+*.docx
+
+# Internal audit/history files — retain locally, never stage for public release.
+/stage40_*.txt
+/stage101_*
+/README_stage101_package.md
+/v5_5_8_8_change_audit_report.*
+/v5_5_8_8_rule_change_specification.md
+/v5_5_8_8_change_audit_review_queue_*.csv
+
+# Temporary files
+*.log
+*.tmp
+.ipynb_checkpoints/
+# Local research data and security scan
+git_security_scan.txt
