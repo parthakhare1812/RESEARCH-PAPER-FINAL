@@ -63,7 +63,8 @@ def main():
             if not cur[col].equals(ref[col]):
                 raise ValueError(f"{condition}: {col} differs from target-only condition.")
     # One row per item, with aligned outputs.
-    wide = ref[["conversation_id", "function_label", "fold"]].copy()\n    wide[ID_COL] = wide.index
+    wide = ref[["conversation_id", "function_label", "fold"]].copy()
+    wide[ID_COL] = wide.index
     for condition, df in frames.items():
         cur = df.set_index(ID_COL).sort_index()
         wide[condition + "_prediction"] = cur["predicted_label"]
